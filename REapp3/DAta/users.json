@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "username": "Administrator",
+    "password": "123456987@admin",
+    "role": "AdminDatabase"
+  },
+  {
+    "id": 2,
+    "username": "Admin_Room",
+    "password": "123456987@admin",
+    "role": "AdminRoom"
+  }
+]

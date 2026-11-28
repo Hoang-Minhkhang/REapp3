@@ -15,7 +15,7 @@
     <NuGetPackageImportStamp>
     </NuGetPackageImportStamp>
     <IsWebBootstrapper>true</IsWebBootstrapper>
-    <PublishUrl>D:\Application16\REapp3\publish\</PublishUrl>
+    <PublishUrl>D:\Application16\REapp3\REapp3\publish\</PublishUrl>
     <Install>true</Install>
     <InstallFrom>Web</InstallFrom>
     <UpdateEnabled>true</UpdateEnabled>
@@ -25,11 +25,11 @@
     <UpdatePeriodically>false</UpdatePeriodically>
     <UpdateRequired>false</UpdateRequired>
     <MapFileExtensions>true</MapFileExtensions>
-    <InstallUrl>https://hoang-minhkhang.github.io/REapp3/publish/</InstallUrl>
+    <InstallUrl>https://hoang-minhkhang.github.io/REapp3/</InstallUrl>
     <ProductName>REapp3</ProductName>
     <PublisherName>Hoàng Minh Khang</PublisherName>
     <SuiteName>REapp3</SuiteName>
-    <ApplicationRevision>14</ApplicationRevision>
+    <ApplicationRevision>18</ApplicationRevision>
     <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
     <UseApplicationTrust>false</UseApplicationTrust>
     <CreateDesktopShortcut>true</CreateDesktopShortcut>

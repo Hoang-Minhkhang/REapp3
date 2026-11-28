@@ -1,8 +1,14 @@
-2026/11/15-15:16:57.933 2748 Reusing MANIFEST D:\Application16\REapp3\REapp3\bin\Debug\REapp3.exe.WebView2\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
-2026/11/15-15:16:57.935 2748 Recovering log #8
-2026/11/15-15:16:57.935 2748 Level-0 table #10: started
-2026/11/15-15:16:57.941 2748 Level-0 table #10: 37210 bytes OK
-2026/11/15-15:16:57.941 2748 Recovering log #10
-2026/11/15-15:16:57.945 2748 Reusing old log D:\Application16\REapp3\REapp3\bin\Debug\REapp3.exe.WebView2\EBWebView\Default\Local Storage\leveldb/000010.log 
-2026/11/15-15:16:57.947 2748 Delete type=0 #8
-2026/11/15-15:16:57.947 2748 Delete type=2 #11
+2026/11/24-20:20:32.152 7e5c Reusing MANIFEST D:\Application16\REapp3\REapp3\bin\Debug\REapp3.exe.WebView2\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/11/24-20:20:32.154 7e5c Recovering log #13
+2026/11/24-20:20:32.158 7e5c Reusing old log D:\Application16\REapp3\REapp3\bin\Debug\REapp3.exe.WebView2\EBWebView\Default\Local Storage\leveldb/000013.log 
+2026/11/24-20:20:38.440 50b8 Level-0 table #16: started
+2026/11/24-20:20:38.447 50b8 Level-0 table #16: 27735 bytes OK
+2026/11/24-20:20:38.450 50b8 Delete type=0 #13
+2026/11/24-20:20:38.450 7e5c Compacting 4@0 + 0@1 files
+2026/11/24-20:20:38.458 7e5c Generated table #17@0: 26 keys, 13431 bytes
+2026/11/24-20:20:38.458 7e5c Compacted 4@0 + 0@1 files => 13431 bytes
+2026/11/24-20:20:38.459 7e5c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/24-20:20:38.461 7e5c Delete type=2 #7
+2026/11/24-20:20:38.461 7e5c Delete type=2 #10
+2026/11/24-20:20:38.461 7e5c Delete type=2 #12
+2026/11/24-20:20:38.461 7e5c Delete type=2 #16

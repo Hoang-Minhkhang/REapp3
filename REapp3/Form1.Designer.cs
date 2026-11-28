@@ -46,6 +46,7 @@
 			this.tabControl3 = new System.Windows.Forms.TabControl();
 			this.tabPage5 = new System.Windows.Forms.TabPage();
 			this.groupBox1 = new System.Windows.Forms.GroupBox();
+			this.button9 = new System.Windows.Forms.Button();
 			this.pictureBox1 = new System.Windows.Forms.PictureBox();
 			this.button3 = new System.Windows.Forms.Button();
 			this.MatKhau = new System.Windows.Forms.MaskedTextBox();
@@ -68,6 +69,7 @@
 			this.button7 = new System.Windows.Forms.Button();
 			this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
 			this.tabPage6 = new System.Windows.Forms.TabPage();
+			this.dATABASEToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
 			this.tabControl2.SuspendLayout();
 			this.tabPage2.SuspendLayout();
 			this.tabControl3.SuspendLayout();
@@ -158,29 +160,31 @@
 			// 
 			// button4
 			// 
-			this.button4.Location = new System.Drawing.Point(369, 231);
+			this.button4.BackColor = System.Drawing.Color.Violet;
+			this.button4.Location = new System.Drawing.Point(330, 231);
 			this.button4.Name = "button4";
-			this.button4.Size = new System.Drawing.Size(124, 22);
+			this.button4.Size = new System.Drawing.Size(85, 22);
 			this.button4.TabIndex = 12;
 			this.button4.Text = "Keyboard";
-			this.button4.UseVisualStyleBackColor = true;
+			this.button4.UseVisualStyleBackColor = false;
 			this.button4.Click += new System.EventHandler(this.button4_Click);
 			// 
 			// button2
 			// 
+			this.button2.BackColor = System.Drawing.Color.Yellow;
 			this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-			this.button2.Location = new System.Drawing.Point(157, 231);
+			this.button2.Location = new System.Drawing.Point(114, 231);
 			this.button2.Name = "button2";
 			this.button2.Size = new System.Drawing.Size(102, 22);
 			this.button2.TabIndex = 10;
 			this.button2.Text = "agreement";
-			this.button2.UseVisualStyleBackColor = true;
+			this.button2.UseVisualStyleBackColor = false;
 			this.button2.Click += new System.EventHandler(this.button2_Click);
 			// 
 			// button1
 			// 
 			this.button1.FlatStyle = System.Windows.Forms.FlatStyle.System;
-			this.button1.Location = new System.Drawing.Point(49, 231);
+			this.button1.Location = new System.Drawing.Point(6, 231);
 			this.button1.Name = "button1";
 			this.button1.Size = new System.Drawing.Size(102, 22);
 			this.button1.TabIndex = 9;
@@ -229,6 +233,7 @@
 			// 
 			// groupBox1
 			// 
+			this.groupBox1.Controls.Add(this.button9);
 			this.groupBox1.Controls.Add(this.tabControl2);
 			this.groupBox1.Controls.Add(this.pictureBox1);
 			this.groupBox1.Controls.Add(this.button4);
@@ -251,6 +256,18 @@
 			this.groupBox1.TabStop = false;
 			this.groupBox1.Text = "REapp3  Sign in";
 			// 
+			// button9
+			// 
+			this.button9.BackColor = System.Drawing.Color.MediumTurquoise;
+			this.button9.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+			this.button9.Location = new System.Drawing.Point(421, 231);
+			this.button9.Name = "button9";
+			this.button9.Size = new System.Drawing.Size(86, 22);
+			this.button9.TabIndex = 21;
+			this.button9.Text = "DATABASE";
+			this.button9.UseVisualStyleBackColor = false;
+			this.button9.Click += new System.EventHandler(this.button9_Click);
+			// 
 			// pictureBox1
 			// 
 			this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
@@ -265,7 +282,7 @@
 			// 
 			this.button3.BackColor = System.Drawing.Color.Lime;
 			this.button3.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-			this.button3.Location = new System.Drawing.Point(265, 231);
+			this.button3.Location = new System.Drawing.Point(222, 231);
 			this.button3.Name = "button3";
 			this.button3.Size = new System.Drawing.Size(102, 22);
 			this.button3.TabIndex = 11;
@@ -404,7 +421,8 @@
 			// 
 			this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.đăngNhậpToolStripMenuItem,
-            this.helpToolStripMenuItem});
+            this.helpToolStripMenuItem,
+            this.dATABASEToolStripMenuItem});
 			this.menuStrip1.Location = new System.Drawing.Point(0, 0);
 			this.menuStrip1.Name = "menuStrip1";
 			this.menuStrip1.Size = new System.Drawing.Size(541, 24);
@@ -483,6 +501,12 @@
 			this.tabPage6.Text = "tabPage6";
 			this.tabPage6.UseVisualStyleBackColor = true;
 			// 
+			// dATABASEToolStripMenuItem
+			// 
+			this.dATABASEToolStripMenuItem.Name = "dATABASEToolStripMenuItem";
+			this.dATABASEToolStripMenuItem.Size = new System.Drawing.Size(75, 20);
+			this.dATABASEToolStripMenuItem.Text = "DATABASE";
+			// 
 			// Form1
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -558,6 +582,8 @@
 		private System.Windows.Forms.Button button7;
 		private System.Windows.Forms.TableLayoutPanel tableLayoutPanel1;
 		private System.Windows.Forms.TabPage tabPage6;
+		private System.Windows.Forms.Button button9;
+		private System.Windows.Forms.ToolStripMenuItem dATABASEToolStripMenuItem;
 	}
 }
 

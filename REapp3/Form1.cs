@@ -2,20 +2,30 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Diagnostics;
 using System.Drawing;
+using System.IO; 
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using System.Diagnostics;
+using System.Data.SqlClient;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
 namespace REapp3
 {
+
 	public partial class Form1 : Form
 	{
 		public Form1()
 		{
 			InitializeComponent();
+		}
+		public class User
+		{
+			public string Username;
+			public string Password;
+			public string Nickname;
 		}
 		string currentUsername = "";
 		string nickname = "";
@@ -23,7 +33,30 @@ namespace REapp3
 		bool dangnhap = false;
 		private void button7_Click(object sender, EventArgs e)
 		{
-			tabControl3.SelectedIndex = 0; 
+			tabControl3.SelectedIndex = 0;
+		}
+		private List<User> LoadUsers()
+		{
+			List<User> users = new List<User>();
+
+			string[] lines =
+				System.IO.File.ReadAllLines("users.txt");
+
+			foreach (string line in lines)
+			{
+				string[] p = line.Split('|');
+
+				if (p.Length >= 3)
+				{
+					users.Add(new User()
+					{
+						Username = p[0],
+						Password = p[1],
+						Nickname = p[2]
+					});
+				}
+			}
+			return users;
 		}
 
 		private void button2_Click(object sender, EventArgs e)
@@ -70,7 +103,7 @@ namespace REapp3
 				MatKhau.Text = "";
 				Form2 form2 = new Form2(username, nickname, TruyenForm2);
 				form2.Show();
-				
+
 
 			}
 			else
@@ -106,17 +139,38 @@ namespace REapp3
 
 		private void button1_Click(object sender, EventArgs e)
 		{
-			this.Close(); 
+			this.Close();
 		}
 
 		private void button8_Click(object sender, EventArgs e)
 		{
-			tabControl3.SelectedIndex = 0; 
+			tabControl3.SelectedIndex = 0;
 		}
 
 		private void Form1_FormClosing(object sender, FormClosingEventArgs e)
 		{
-			
+
+		}
+
+		private void button9_Click(object sender, EventArgs e)
+		{
+			List<User> users = LoadUsers();
+			string TruyenForm2 = "DATABASE LOG IN - " + DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss") + "\n "; 
+			foreach (User user in users)
+			{
+				if (user.Username == TaiKhoan.Text &&
+				   user.Password == MatKhau.Text)
+				{
+					MainForm mainform = new MainForm(user.Username , user.Nickname);
+					mainform.Show();
+					Form2 form2 = new Form2(user.Username, user.Nickname, TruyenForm2);
+					form2.Show();
+
+					return;
+				}
+			}
+
+			MessageBox.Show("Sai tài khoản hoặc mật khẩu");
 		}
 	}
 }

@@ -24,7 +24,7 @@ namespace REapp3
 		private TimeSpan pausedTime = TimeSpan.Zero;
 		private bool ok = true;
 		private int windows2choice = 0; 
-		private string ver = "REapp3 v0.1 UNrealeased yet - Last Update 13-11-2026 ";
+		private string ver = "REapp3 v0.2 UNrealeased yet - Last Update 28-11-2026 ";
 		public MainForm(string username, string nickname)
 		{
 			InitializeComponent();
@@ -59,8 +59,58 @@ namespace REapp3
 		
 		private void MainForm_Load(object sender, EventArgs e)
 		{
-			usernameToolStripMenuItem.Text = _nickname; 
+			notifyIcon1.Visible = true;
+			notifyIcon1.Text = "REapp3";
+			ContextMenuStrip menu =	  new ContextMenuStrip();
+			menu.Items.Add("Mở");
+			menu.Items.Add("Print Preview ");
+			menu.Items.Add("Mở log ");
+			menu.Items.Add("TimeTable");
+			menu.Items[0].Click += (s, ev) =>
+			{
+				this.Show();
+				this.WindowState = FormWindowState.Normal;
+			};
+
+			menu.Items[1].Click += (s, ev) =>
+			{
+				button2.PerformClick();
+			};
+			menu.Items[2].Click += (s, ev) =>
+			{
+				button1.PerformClick();
+			};
+			menu.Items[3].Click += (s, ev) =>
+			{
+				button5.PerformClick();
+				this.Show();
+			};
+
+			ToolStripMenuItem slideShowMenu =
+	new ToolStripMenuItem("SlideShow");
+
+			// Menu con
+			ToolStripMenuItem startItem =
+				new ToolStripMenuItem("Start");
+
+			ToolStripMenuItem pauseItem =
+				new ToolStripMenuItem("Pause");
+
+			ToolStripMenuItem stopItem =
+				new ToolStripMenuItem("Stop");
+
+			// Gắn vào SlideShow
+			slideShowMenu.DropDownItems.Add(startItem);
+			slideShowMenu.DropDownItems.Add(pauseItem);
+			slideShowMenu.DropDownItems.Add(stopItem);
+
+			// Thêm vào menu chính
+			menu.Items.Add(slideShowMenu);
+			notifyIcon1.ContextMenuStrip = menu;
+			usernameToolStripMenuItem.Text = _nickname;
+			
 		}
+		
 		private List<TaskItem> tasks =
 	new List<TaskItem>();
 
@@ -83,12 +133,12 @@ namespace REapp3
 		{
 			tabControl1.SelectedIndex = 1; 
 		}
-		private string tbkinfo = "Thời khóa biểu lần 5 áp dụng ngày 07 11 2026 có thời hạn nhiều tuần ";
-		private int tkbEXPday = 27;
-		private int tkbEXPmonth = 11;
+		private string tbkinfo = "Thời khóa biểu lần 7 áp dụng ngày 30 11 2026 có thời hạn nhiều tuần ";
+		private int tkbEXPday = 15;
+		private int tkbEXPmonth = 12;
 		private int tkbEXPyear = 2026;
-		private string tkbname = "TKB L5";
-		private string note = $"Thời khóa biểu lần 5 \n Thời khóa biểu có tính hợp lý "; 
+		private string tkbname = "TKB L7";
+		private string note = $"Thời khóa biểu lần 7 \n tồn tại lâu dài  "; 
 		private void tabPage2_Enter(object sender, EventArgs e)
 		{
 			if (ok)
@@ -215,7 +265,7 @@ namespace REapp3
 			isRunning = false;
 			button17.PerformClick();
 			TruyenForm2 += $"Kết thúc phiên làm việc - tổng thời gian là  {label19.Text} vào {DateTime.Now}\n";
-			TruyenForm2 += $"Chữ Ký {_username}\n \n \n \n \n \n \n \n \n \n _________________________________ \n Reapplication3 {ver} \n  xuất vào {DateTime.Now} ";
+			TruyenForm2 += $"Chữ Ký {_username}\n \n \n \n \n \n \n _________________________________ \n Reapplication3 {ver} \n  xuất vào {DateTime.Now} ";
 			Form2 form2 = new Form2(_username, _nickname, TruyenForm2);
 			form2.Show();
 			notifyIcon1.BalloonTipTitle = "Thông báo";
@@ -442,6 +492,22 @@ namespace REapp3
 			{
 				tabControl1.SelectedIndex = 2;
 			}
+			else if (e.KeyCode == Keys.F1)
+			{
+				button1.PerformClick(); 
+			}
+			else if (e.KeyCode == Keys.F4)
+			{
+				button3.PerformClick(); 
+			}
+			else if (e.KeyCode == Keys.F6)
+			{
+				button2.PerformClick(); 
+			}
+			else if (e.KeyCode == Keys.F7)
+			{
+				button4.PerformClick(); 
+			}
 			else if (e.KeyCode == Keys.F3)
 			{
 				tabControl1.SelectedIndex = 1;
@@ -476,6 +542,37 @@ namespace REapp3
 			frm.IncomingImage = pictureBox1.Image;
 
 			frm.Show();
+		}
+
+		private void button18_Click(object sender, EventArgs e)
+		{
+			TruyenForm2 = ""; 
+		}
+
+		private void processToolStripMenuItem_Click(object sender, EventArgs e)
+		{
+			button8.PerformClick(); 
+		}
+
+		private void startToolStripMenuItem_Click(object sender, EventArgs e)
+		{
+			button7.PerformClick(); 
+		}
+
+		private void pauseToolStripMenuItem_Click(object sender, EventArgs e)
+		{
+			button9.PerformClick();
+
+		}
+
+		private void stopToolStripMenuItem_Click(object sender, EventArgs e)
+		{
+			button10.PerformClick();
+		}
+
+		private void inputListToolStripMenuItem_Click(object sender, EventArgs e)
+		{
+			button13.PerformClick();
 		}
 	}
 }

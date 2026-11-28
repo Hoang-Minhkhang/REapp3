@@ -38,6 +38,17 @@
 			this.aboutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
 			this.usernameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
 			this.signOutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.congViecToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.processToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.actionToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.startToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.pauseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.stopToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.inputListToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.showToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+			this.startToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+			this.pauseToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+			this.stopToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
 			this.tabControl1 = new System.Windows.Forms.TabControl();
 			this.tabPage1 = new System.Windows.Forms.TabPage();
 			this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
@@ -72,6 +83,7 @@
 			this.tabPage3 = new System.Windows.Forms.TabPage();
 			this.tableLayoutPanel5 = new System.Windows.Forms.TableLayoutPanel();
 			this.groupBox2 = new System.Windows.Forms.GroupBox();
+			this.button18 = new System.Windows.Forms.Button();
 			this.button17 = new System.Windows.Forms.Button();
 			this.button12 = new System.Windows.Forms.Button();
 			this.button11 = new System.Windows.Forms.Button();
@@ -133,7 +145,8 @@
 			this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.rEaToolStripMenuItem,
             this.hELPToolStripMenuItem,
-            this.usernameToolStripMenuItem});
+            this.usernameToolStripMenuItem,
+            this.congViecToolStripMenuItem});
 			this.menuStrip1.Location = new System.Drawing.Point(0, 0);
 			this.menuStrip1.Name = "menuStrip1";
 			this.menuStrip1.Size = new System.Drawing.Size(1170, 24);
@@ -192,6 +205,90 @@
 			this.signOutToolStripMenuItem.Text = "Sign out ";
 			this.signOutToolStripMenuItem.Click += new System.EventHandler(this.signOutToolStripMenuItem_Click);
 			// 
+			// congViecToolStripMenuItem
+			// 
+			this.congViecToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.processToolStripMenuItem,
+            this.actionToolStripMenuItem,
+            this.inputListToolStripMenuItem,
+            this.showToolStripMenuItem});
+			this.congViecToolStripMenuItem.Name = "congViecToolStripMenuItem";
+			this.congViecToolStripMenuItem.Size = new System.Drawing.Size(70, 20);
+			this.congViecToolStripMenuItem.Text = "CongViec";
+			// 
+			// processToolStripMenuItem
+			// 
+			this.processToolStripMenuItem.Name = "processToolStripMenuItem";
+			this.processToolStripMenuItem.Size = new System.Drawing.Size(120, 22);
+			this.processToolStripMenuItem.Text = "Process";
+			this.processToolStripMenuItem.Click += new System.EventHandler(this.processToolStripMenuItem_Click);
+			// 
+			// actionToolStripMenuItem
+			// 
+			this.actionToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.startToolStripMenuItem,
+            this.pauseToolStripMenuItem,
+            this.stopToolStripMenuItem});
+			this.actionToolStripMenuItem.Name = "actionToolStripMenuItem";
+			this.actionToolStripMenuItem.Size = new System.Drawing.Size(120, 22);
+			this.actionToolStripMenuItem.Text = "Action";
+			// 
+			// startToolStripMenuItem
+			// 
+			this.startToolStripMenuItem.Name = "startToolStripMenuItem";
+			this.startToolStripMenuItem.Size = new System.Drawing.Size(105, 22);
+			this.startToolStripMenuItem.Text = "Start";
+			this.startToolStripMenuItem.Click += new System.EventHandler(this.startToolStripMenuItem_Click);
+			// 
+			// pauseToolStripMenuItem
+			// 
+			this.pauseToolStripMenuItem.Name = "pauseToolStripMenuItem";
+			this.pauseToolStripMenuItem.Size = new System.Drawing.Size(105, 22);
+			this.pauseToolStripMenuItem.Text = "Pause";
+			this.pauseToolStripMenuItem.Click += new System.EventHandler(this.pauseToolStripMenuItem_Click);
+			// 
+			// stopToolStripMenuItem
+			// 
+			this.stopToolStripMenuItem.Name = "stopToolStripMenuItem";
+			this.stopToolStripMenuItem.Size = new System.Drawing.Size(105, 22);
+			this.stopToolStripMenuItem.Text = "Stop";
+			this.stopToolStripMenuItem.Click += new System.EventHandler(this.stopToolStripMenuItem_Click);
+			// 
+			// inputListToolStripMenuItem
+			// 
+			this.inputListToolStripMenuItem.Name = "inputListToolStripMenuItem";
+			this.inputListToolStripMenuItem.Size = new System.Drawing.Size(120, 22);
+			this.inputListToolStripMenuItem.Text = "InputList";
+			this.inputListToolStripMenuItem.Click += new System.EventHandler(this.inputListToolStripMenuItem_Click);
+			// 
+			// showToolStripMenuItem
+			// 
+			this.showToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.startToolStripMenuItem1,
+            this.pauseToolStripMenuItem1,
+            this.stopToolStripMenuItem1});
+			this.showToolStripMenuItem.Name = "showToolStripMenuItem";
+			this.showToolStripMenuItem.Size = new System.Drawing.Size(120, 22);
+			this.showToolStripMenuItem.Text = "Show";
+			// 
+			// startToolStripMenuItem1
+			// 
+			this.startToolStripMenuItem1.Name = "startToolStripMenuItem1";
+			this.startToolStripMenuItem1.Size = new System.Drawing.Size(105, 22);
+			this.startToolStripMenuItem1.Text = "Start";
+			// 
+			// pauseToolStripMenuItem1
+			// 
+			this.pauseToolStripMenuItem1.Name = "pauseToolStripMenuItem1";
+			this.pauseToolStripMenuItem1.Size = new System.Drawing.Size(105, 22);
+			this.pauseToolStripMenuItem1.Text = "Pause";
+			// 
+			// stopToolStripMenuItem1
+			// 
+			this.stopToolStripMenuItem1.Name = "stopToolStripMenuItem1";
+			this.stopToolStripMenuItem1.Size = new System.Drawing.Size(105, 22);
+			this.stopToolStripMenuItem1.Text = "Stop";
+			// 
 			// tabControl1
 			// 
 			this.tabControl1.Controls.Add(this.tabPage1);
@@ -221,7 +318,7 @@
 			this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50.35461F));
 			this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 49.64539F));
 			this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 324F));
-			this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 216F));
+			this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 221F));
 			this.tableLayoutPanel1.Controls.Add(this.label1, 0, 0);
 			this.tableLayoutPanel1.Controls.Add(this.button1, 0, 1);
 			this.tableLayoutPanel1.Controls.Add(this.button2, 1, 1);
@@ -273,7 +370,7 @@
 			this.button2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(128)))));
 			this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
 			this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button2.Location = new System.Drawing.Point(313, 73);
+			this.button2.Location = new System.Drawing.Point(310, 73);
 			this.button2.Name = "button2";
 			this.button2.Size = new System.Drawing.Size(158, 118);
 			this.button2.TabIndex = 2;
@@ -287,7 +384,7 @@
 			this.button3.BackColor = System.Drawing.Color.Cyan;
 			this.button3.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
 			this.button3.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button3.Location = new System.Drawing.Point(618, 73);
+			this.button3.Location = new System.Drawing.Point(613, 73);
 			this.button3.Name = "button3";
 			this.button3.Size = new System.Drawing.Size(156, 118);
 			this.button3.TabIndex = 3;
@@ -301,7 +398,7 @@
 			this.button4.BackColor = System.Drawing.Color.MediumSpringGreen;
 			this.button4.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
 			this.button4.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button4.Location = new System.Drawing.Point(942, 73);
+			this.button4.Location = new System.Drawing.Point(937, 73);
 			this.button4.Name = "button4";
 			this.button4.Size = new System.Drawing.Size(153, 118);
 			this.button4.TabIndex = 4;
@@ -339,7 +436,7 @@
 			this.button16.BackColor = System.Drawing.Color.Yellow;
 			this.button16.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
 			this.button16.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button16.Location = new System.Drawing.Point(313, 342);
+			this.button16.Location = new System.Drawing.Point(310, 342);
 			this.button16.Name = "button16";
 			this.button16.Size = new System.Drawing.Size(151, 120);
 			this.button16.TabIndex = 7;
@@ -637,6 +734,7 @@
 			// 
 			// groupBox2
 			// 
+			this.groupBox2.Controls.Add(this.button18);
 			this.groupBox2.Controls.Add(this.button17);
 			this.groupBox2.Controls.Add(this.button12);
 			this.groupBox2.Controls.Add(this.button11);
@@ -657,6 +755,20 @@
 			this.groupBox2.TabIndex = 0;
 			this.groupBox2.TabStop = false;
 			this.groupBox2.Text = "CongViec";
+			// 
+			// button18
+			// 
+			this.button18.BackColor = System.Drawing.Color.Yellow;
+			this.button18.Cursor = System.Windows.Forms.Cursors.Default;
+			this.button18.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+			this.button18.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.button18.Location = new System.Drawing.Point(501, 59);
+			this.button18.Name = "button18";
+			this.button18.Size = new System.Drawing.Size(75, 35);
+			this.button18.TabIndex = 12;
+			this.button18.Text = "RESET string";
+			this.button18.UseVisualStyleBackColor = false;
+			this.button18.Click += new System.EventHandler(this.button18_Click);
 			// 
 			// button17
 			// 
@@ -1030,7 +1142,7 @@
 			// notifyIcon1
 			// 
 			this.notifyIcon1.Icon = ((System.Drawing.Icon)(resources.GetObject("notifyIcon1.Icon")));
-			this.notifyIcon1.Text = "notifyIcon1";
+			this.notifyIcon1.Text = "REapp3";
 			this.notifyIcon1.Visible = true;
 			this.notifyIcon1.MouseDoubleClick += new System.Windows.Forms.MouseEventHandler(this.notifyIcon1_MouseDoubleClick);
 			// 
@@ -1164,5 +1276,17 @@
 		private System.Windows.Forms.Label label24;
 		private System.Windows.Forms.Label label23;
 		private System.Windows.Forms.NotifyIcon notifyIcon1;
+		private System.Windows.Forms.Button button18;
+		private System.Windows.Forms.ToolStripMenuItem congViecToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem processToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem actionToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem startToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem pauseToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem stopToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem inputListToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem showToolStripMenuItem;
+		private System.Windows.Forms.ToolStripMenuItem startToolStripMenuItem1;
+		private System.Windows.Forms.ToolStripMenuItem pauseToolStripMenuItem1;
+		private System.Windows.Forms.ToolStripMenuItem stopToolStripMenuItem1;
 	}
 }

@@ -1,0 +1,7 @@
+Administrator|123456987@admin|Hoang-MinhKhang
+DATABASE|123456987|THOTHO
+Thanh13482|123456987|THanhThanh
+ThoVo|123456987123456987@admin|ThoVo
+MinhKhang@1995|123456987@admin|Hoàng Minh Khang 
+MinhThanh@1995|123456987@admin|ThanhThanhy
+REAPP3@TEST.com|123456987@admin|REapp3 Test Employee 
