@@ -74,15 +74,18 @@ namespace REapp3
 
 			menu.Items[1].Click += (s, ev) =>
 			{
-				button2.PerformClick();
+				windows2choice = 2;
+				Windows2 windows2 = new Windows2(_username, windows2choice, pdfPath);
+				windows2.Show();
 			};
 			menu.Items[2].Click += (s, ev) =>
 			{
-				button1.PerformClick();
+				Form2 form2 = new Form2(_username, _nickname, TruyenForm2);
+				form2.Show();
 			};
 			menu.Items[3].Click += (s, ev) =>
 			{
-				button5.PerformClick();
+				tabControl1.SelectedIndex = 1;
 				this.Show();
 			};
 
@@ -133,12 +136,12 @@ namespace REapp3
 		{
 			tabControl1.SelectedIndex = 1; 
 		}
-		private string tbkinfo = "Thời khóa biểu lần 7 áp dụng ngày 30 11 2026 có thời hạn nhiều tuần ";
-		private int tkbEXPday = 15;
+		private string tbkinfo = "Thời khóa biểu lần 8 áp dụng ngày 30 11 2026 có thời hạn nhiều tuần ";
+		private int tkbEXPday = 22;
 		private int tkbEXPmonth = 12;
 		private int tkbEXPyear = 2026;
-		private string tkbname = "TKB L7";
-		private string note = $"Thời khóa biểu lần 7 \n tồn tại lâu dài  "; 
+		private string tkbname = "TKB L8";
+		private string note = $"Thời khóa biểu lần 8 \n tồn tại lâu dài  "; 
 		private void tabPage2_Enter(object sender, EventArgs e)
 		{
 			if (ok)
@@ -494,19 +497,25 @@ namespace REapp3
 			}
 			else if (e.KeyCode == Keys.F1)
 			{
-				button1.PerformClick(); 
+				Form2 form2 = new Form2(_username, _nickname, TruyenForm2);
+				form2.Show();
 			}
 			else if (e.KeyCode == Keys.F4)
 			{
-				button3.PerformClick(); 
+				windows2choice = 1;
+				Windows2 windows2 = new Windows2(_username, windows2choice, pdfPath);
+				windows2.Show();
 			}
 			else if (e.KeyCode == Keys.F6)
 			{
-				button2.PerformClick(); 
+				windows2choice = 2;
+				Windows2 windows2 = new Windows2(_username, windows2choice, pdfPath);
+				windows2.Show();
 			}
 			else if (e.KeyCode == Keys.F7)
 			{
-				button4.PerformClick(); 
+				Form3 form3 = new Form3(_username, _nickname);
+				form3.Show();
 			}
 			else if (e.KeyCode == Keys.F3)
 			{

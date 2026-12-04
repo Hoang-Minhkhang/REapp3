@@ -1,14 +1,15 @@
-2026/11/24-20:20:32.152 7e5c Reusing MANIFEST D:\Application16\REapp3\REapp3\bin\Debug\REapp3.exe.WebView2\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
-2026/11/24-20:20:32.154 7e5c Recovering log #13
-2026/11/24-20:20:32.158 7e5c Reusing old log D:\Application16\REapp3\REapp3\bin\Debug\REapp3.exe.WebView2\EBWebView\Default\Local Storage\leveldb/000013.log 
-2026/11/24-20:20:38.440 50b8 Level-0 table #16: started
-2026/11/24-20:20:38.447 50b8 Level-0 table #16: 27735 bytes OK
-2026/11/24-20:20:38.450 50b8 Delete type=0 #13
-2026/11/24-20:20:38.450 7e5c Compacting 4@0 + 0@1 files
-2026/11/24-20:20:38.458 7e5c Generated table #17@0: 26 keys, 13431 bytes
-2026/11/24-20:20:38.458 7e5c Compacted 4@0 + 0@1 files => 13431 bytes
-2026/11/24-20:20:38.459 7e5c compacted to: files[ 0 1 1 0 0 0 0 ]
-2026/11/24-20:20:38.461 7e5c Delete type=2 #7
-2026/11/24-20:20:38.461 7e5c Delete type=2 #10
-2026/11/24-20:20:38.461 7e5c Delete type=2 #12
-2026/11/24-20:20:38.461 7e5c Delete type=2 #16
+2026/12/03-13:37:55.653 6fa4 Reusing MANIFEST D:\Application16\REapp3\REapp3\bin\Debug\REapp3.exe.WebView2\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/03-13:37:55.655 6fa4 Recovering log #38
+2026/12/03-13:37:55.659 6fa4 Reusing old log D:\Application16\REapp3\REapp3\bin\Debug\REapp3.exe.WebView2\EBWebView\Default\Local Storage\leveldb/000038.log 
+2026/12/03-15:16:24.152 3508 Level-0 table #42: started
+2026/12/03-15:16:24.155 3508 Level-0 table #42: 43101 bytes OK
+2026/12/03-15:16:24.157 3508 Delete type=0 #38
+2026/12/03-15:16:24.158 6fa4 Compacting 4@0 + 1@1 files
+2026/12/03-15:16:24.163 6fa4 Generated table #43@0: 48 keys, 18946 bytes
+2026/12/03-15:16:24.163 6fa4 Compacted 4@0 + 1@1 files => 18946 bytes
+2026/12/03-15:16:24.163 6fa4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/12/03-15:16:24.164 6fa4 Delete type=2 #30
+2026/12/03-15:16:24.164 6fa4 Delete type=2 #33
+2026/12/03-15:16:24.164 6fa4 Delete type=2 #35
+2026/12/03-15:16:24.164 6fa4 Delete type=2 #39
+2026/12/03-15:16:24.164 6fa4 Delete type=2 #42
